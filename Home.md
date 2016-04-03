@@ -1,8 +1,8 @@
 #Welcome to the ArcSDM wiki!
 
-This page will hold technical details about the project as well as some documentation. 
+This is home wiki for ArcSDM 5 - the new Spatial data modeller toolbox for ArcGis pro
 
-##About
+##About and copyrights
 ArcSDM 5 is being developed by Tero Rönkkö and Janne Kallunki at Geological survey of Finland. Original work listed under historical details. (Tune this)
 
 ### Historical details
