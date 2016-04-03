@@ -2,6 +2,16 @@
 
 This page will hold technical details about the project as well as some documentation. 
 
+##About
+ArcSDM 5 is being developed by Tero Rönkkö and Janne Kallunki at Geological survey of Finland. Original work listed under historical details. (Tune this)
+
+### Historical details
+Contributors and creators of original code are listed here
+  Spatial Data Modeller for ESRI* ArcGIS 9.2
+    Copyright 2007
+    Gary L Raines, Reno, NV, USA: production and certification
+    Don L Sawatzky, Spokane, WA, USA: Python software development
+
 ##Links
 Link to previous versions of ArcSDM (ArcSDM for ArcGis 10) can be found here: http://www.ige.unicamp.br/sdm/
  
