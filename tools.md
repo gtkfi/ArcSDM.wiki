@@ -2,3 +2,17 @@
 
 Toolbox name is ArcSDM
 
+## Fuzzy logic
+
+## Utilities
+
+## Weights of evidence
+
+* Calculate weights (works)
+ * Calculate_Weights.py [renamed from original]
+ * SDMValues.py (rename this)
+ * WorkArounds_93.py (rename this)
+* Grand wofe (Not working)
+* Training sites reduction (works)
+
+
