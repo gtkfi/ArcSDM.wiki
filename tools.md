@@ -12,7 +12,10 @@ Toolbox name is ArcSDM
  * Calculate_Weights.py [renamed from original]
  * SDMValues.py (rename this)
  * WorkArounds_93.py (rename this)
+
 * Grand wofe (Not working)
+
 * Training sites reduction (works)
+ * SiteReduction.py
 
 
