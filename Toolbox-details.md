@@ -13,6 +13,8 @@ Toolbox name is ArcSDM
  * SDMValues.py (rename this)
  * WorkArounds_93.py (rename this)
 
+* Calculate response (processing)
+
 * Grand wofe (Not working)
 
 * Training sites reduction (works)
