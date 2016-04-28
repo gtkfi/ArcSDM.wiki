@@ -20,4 +20,13 @@ Toolbox name is ArcSDM
 * Training sites reduction (works)
  * SiteReduction.py
 
+* Logistic regression
+ * LogisticRegressionAll.py
+ * floatingrasterarray.py
+ * Problems
+  * Uses own tmpdir
+  * Not working correcly
+ 
+
+
 
