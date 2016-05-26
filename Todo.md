@@ -9,7 +9,7 @@
 >     * You may use, distribute and modify this code under the <br>
 >     * terms of the XYZ license, which unfortunately won't be <br>
 >     * written for another century. <br>
->     *
->     * You should have received a copy of the XYZ license with
->     * this file. If not, please write to: , or visit :
->     */
+>     * <br>
+>     * You should have received a copy of the XYZ license with <br>
+>     * this file. If not, please write to: , or visit : <br>
+>     */ <br>
