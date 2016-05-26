@@ -5,6 +5,7 @@ Toolbox name is ArcSDM
 ## Fuzzy logic
 
 ## Utilities
+ * AddBearings tool (addbearings.py)
 
 ## Weights of evidence
 
@@ -25,8 +26,7 @@ Toolbox name is ArcSDM
  * floatingrasterarray.py
  * Problems
   * Uses own tmpdir
-  * Not working correcly
- 
+  * Needs work 
 
 
 
