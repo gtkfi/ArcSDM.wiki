@@ -6,6 +6,8 @@ Toolbox name is ArcSDM
 
 ## Utilities
  * AddBearings tool (addbearings.py)
+ * Calculate bends (calculate_bends.py)
+ * 
 
 ## Weights of evidence
 
