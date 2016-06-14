@@ -20,8 +20,11 @@ Toolbox name is ArcSDM
 
 * Grand wofe (Not working)
 
-* Training sites reduction (works)
+* Training sites reduction (works with shapes and geodatabase) 
  * SiteReduction.py
+  * SDMValues.py removed 
+ * Work needed 
+ 
 
 * Logistic regression
  * LogisticRegressionAll.py
@@ -32,3 +35,5 @@ Toolbox name is ArcSDM
 
 
 
+## SCripts
+ * SDMValues - why is this needed? Closer study required.
