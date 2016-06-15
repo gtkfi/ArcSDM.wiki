@@ -14,7 +14,8 @@ Shapefiles for the project are contained under /shp directory
 * **ni_deposits** - *Points* - Known nickel deposits (can be used as training points)
 * **struli97.shp** - *Polygon* - Tectonic structures from bedrock map in 1:1M scale
 * **study_area.shp** - *Polygon* - Study area mask polygon (can and should be used as mask)
-* 
+
+
 ## Grids
 
 All grids in 1000m x 1000m scale
