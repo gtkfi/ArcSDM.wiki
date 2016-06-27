@@ -5,3 +5,4 @@
 * Demo data
 * Installer for Toolbox
 * Installer package for the whole thing (Demo + Toolbox)
+* Incorporate Caffe?
