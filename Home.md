@@ -2,6 +2,13 @@
 
 This is home wiki for ArcSDM 5 - the new Spatial data modeller toolbox for ArcGis pro
 
+## Howto start
+
+[[Refer to howto documentation|Howto start]].
+
+## Various
+
+
 Ideas are to be written on [[Ideas page|Ideas]]. 
 
 Information and status of the tools in the toolbox is found [[here|Toolbox details]].
