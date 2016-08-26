@@ -1,7 +1,16 @@
 #Toolbox details
 
-Toolbox name is ArcSDM
+Toolbox names are  ArcSDM and ArcSDMPythonToolbox
 
+
+#Python Toolbox
+
+## Weights of evidence
+ * Training sites reduction
+ * Calculate weights (Doesn't work correctly or incorrect input data?)
+ 
+
+# Binary toolbox
 ## Fuzzy logic
 
 ## Utilities
