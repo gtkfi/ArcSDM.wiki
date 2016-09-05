@@ -8,7 +8,7 @@ https://desktop.github.com/
 
 Do not work against data directory, instead make new work copy by clicking initworkdir.bat script:
 
-[[https://github.com/gtkfi/ArcSDM/blob/master/initworkdir.png|alt=Initworkdir.png]]
+[[initworkdir.png|alt=Initworkdir.png]]
 
 # Useful things:
 
