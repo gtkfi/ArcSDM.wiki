@@ -22,7 +22,11 @@ ArcSDM 5 is being developed by Tero Rönkkö and Janne Kallunki at Geological su
 ## Items in this package
 
 ### Toolbox 
-Remake of original ArcSDM toolbox for ArcGis Pro (1.2)
+Remake of original binary ArcSDM toolbox for ArcGis Pro (1.2)<br>
+New ArcGis desktop and ArcGis pro compatible ArcSDM python toolbox<br>
+
+
+
 
 ### Data
 ArcSDM 5 comes with new demodata package from northern Finland. Learn more from [[data description|data]] page. 

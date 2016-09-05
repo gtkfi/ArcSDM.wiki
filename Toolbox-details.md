@@ -8,8 +8,12 @@ Toolbox names are  ArcSDM and ArcSDMPythonToolbox
 ## Weights of evidence
  * Training sites reduction
  * Calculate weights (Doesn't work correctly or incorrect input data?)
- 
+ * Logistic regression (WIP Janne)
+ * Area frequency tool (WIP Tero)
 
+## What else?
+ * Add here
+ 
 # Binary toolbox
 ## Fuzzy logic
 
