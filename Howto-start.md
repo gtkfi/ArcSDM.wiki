@@ -8,7 +8,7 @@ https://desktop.github.com/
 
 Do not work against data directory, instead make new work copy by clicking initworkdir.bat script:
 
-[[https://github.com/gtkfi/sdm/blob/master/img/octocat.png|alt=octocat]]
+[[https://github.com/gtkfi/ArcSDM/blob/master/img/initworkdir.png|alt=Initworkdir.bat]]
 
 # Useful things:
 
