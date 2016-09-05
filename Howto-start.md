@@ -8,7 +8,7 @@ https://desktop.github.com/
 
 Do not work against data directory, instead make new work copy by clicking initworkdir.bat script:
 
-[[initworkdir.png|alt=Initworkdir.png]]
+[[images/initworkdir.png|alt=Initworkdir.png]]
 
 # Useful things:
 
