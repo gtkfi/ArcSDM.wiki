@@ -4,6 +4,12 @@
 Either download the zip or to stay up to date with updates, get github desktop client from here:
 https://desktop.github.com/
 
+## Init new workdirectory
+
+Do not work against data directory, instead make new work copy by clicking initworkdir.bat script:
+
+[[https://github.com/gtkfi/sdm/blob/master/img/octocat.png|alt=octocat]]
+
 # Useful things:
 
 
