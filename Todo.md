@@ -2,6 +2,7 @@
 
 * Clear scratchworkspace tool
 * Add TMP directory support 
+* Make training sites reduction tool create new featureclass from output.
 * Make tools recognize target scratchworkspace ("x.dbf" vs. "x")
 * Create new fixed copyright banner for the files and toolbox. Something in this form:
 
