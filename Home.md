@@ -6,6 +6,10 @@ This is home wiki for ArcSDM 5 - the new Spatial data modeller toolbox for ArcGi
 
 [[Refer to howto documentation|Howto start]].
 
+## Status
+
+Currently implementing tools for Arcgis 10.4.1 and ArcGis pro 1.3
+
 ## Various
 
 

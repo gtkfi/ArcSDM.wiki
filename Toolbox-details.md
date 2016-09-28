@@ -6,12 +6,12 @@ Toolbox names are  ArcSDM and ArcSDMPythonToolbox
 #Python Toolbox
 
 ## Weights of evidence
- * Training sites reduction
+ * Training sites reduction (feature complete)
    * Make output layer from the thinning!
  * Calculate weights (Doesn't work correctly or incorrect input data?)
  * Logistic regression (WIP Janne)
  * Area frequency tool (WIP Tero)
- * Calculate Response (WIP T)
+ * Calculate Response (feature complete)
  
 
 ## What else?
