@@ -7,9 +7,9 @@ Learn more about the directory structure at [[directory structure|structure]] pa
 Note! The official metadata is provided with the demo data package - this page is for quick reference only
 
 ## Vectordata
-* **Bedrock200k**
-* **Bedrock200k_line**
-* **Blackshale200k**
+* **Bedrock200k** - Finnish bedrock map 1:200k
+* **Bedrock200k_line** - Finnish bedrock map (boundary lines) 1:200k
+* **Blackshale200k** - Blackshale deposits 1:200k
 * **Domli**
 * **Geochem_1**
 * **Geochem_2**
@@ -40,23 +40,38 @@ Note! The official metadata is provided with the demo data package - this page i
 * **rc_dnsstru** - Reclassified domain structural lines
 * **rm_em_real**
 * **rc_magn** - Reclassified magnetic
-
-
-
-* **bedrock1m** - Bedrock map in raster format
-* **in-phase** - Electromagnetic data?
-* **info** 
-* **litho_lin_dns** - Density of lithological lines
-* **study_area_g** - Study area mask as grid
-* **till_gc_as** - Till geochemistry (As)
+* **rc_magn_4k**
+* **rc_till_au**
+* **rc_till_ba**
+* **rc_till_ca**
+* **rc_till_co**
+* **rc_till_cr**
+* **rc_till_cu**
+* **rc_till_fe**
+* **rc_till_k**
+* **rc_till_la**
+* **rc_till_ni**
+* **rc_till_p**
+* **rc_till_te**
+* **rc_till_th**
+* **rc_till_v**
+* **rc_till_zn**
+* **rockclass200k**
 * **till_gc_au** - Till geochemistry (Au)
+* **till_gc_ba** - Till geochemistry (Ba)
+* **till_gc_ca** - Till geochemistry (Ca)
 * **till_gc_co** - Till geochemistry (Co)
+* **till_gc_cr** - Till geochemistry (Cr)
 * **till_gc_cu** - Till geochemistry (Cu)
 * **till_gc_fe** - Till geochemistry (Fe)
 * **till_gc_k** - Till geochemistry (K)
-* **till_gc_sb** - Till geochemistry (Sb)
+* **till_gc_la** - Till geochemistry (La)
+* **till_gc_ni** - Till geochemistry (Ni)
+* **till_gc_p** - Till geochemistry (P)
 * **till_gc_te** - Till geochemistry (Te)
-* 
+* **till_gc_th** - Till geochemistry (Th)
+* **till_gc_v** - Till geochemistry (V)
+* **till_gc_zn** - Till geochemistry (Zn)
 
 
 
