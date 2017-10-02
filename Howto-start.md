@@ -4,8 +4,29 @@
 Either download the zip or to stay up to date with updates, get github desktop client from here:
 https://desktop.github.com/
 
-## Download demodata
-Demodata is offered as a zip package here: https://www.dropbox.com/s/aq1ltwj2xldwkgs/ArcSDM%20Demodata.zip?dl=0 
+
+### Toolbox <br>
+Click "Clone or download" and select suitable download option for you. "Download Zip" is the safe and easy choice, just open the zip anywhere you like and add the toolbox to ArcGis (Desktop or Pro). <br>
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=w-EAv2A2jOM
+" target="_blank"><img src="http://img.youtube.com/vi/w-EAv2A2jOM/0.jpg" 
+alt="How to download and extract the toolbox" width="240" height="180" border="10" /></a>
+
+
+### Demodata <br>
+Download the demodata as a zip package from here: https://www.dropbox.com/s/aq1ltwj2xldwkgs/ArcSDM%20Demodata.zip?dl=0  <br>
+Open and save the zip optionally to your ArcSDM toolbox installation folder as "Data" folder. Then click "initworkdir.bat" to create (or overwrite older) working copy. <br>
+
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=4rU1oDqEUrQ
+" target="_blank"><img src="http://img.youtube.com/vi/4rU1oDqEUrQ/0.jpg" 
+alt="How to download and extract the toolbox" width="240" height="180" border="10" /></a>
+
+
+### Status
+<br>
+Status of the toolbox should be updated to wiki [Toolbox-details] <bR>
+
 
 ## Init new workdirectory
 
@@ -13,24 +34,4 @@ Do not work against data directory, instead make new work copy by clicking initw
 
 [[images/initworkdir.png|alt=Initworkdir.png]]
 
-# Useful things:
-
-
-
-
-
-For ArcGis pro 1.2 - use Python 3.4 Amd64 whl packages <br>
-
-pip install file.whl <br>
-
-Scipy package http://www.lfd.uci.edu/~gohlke/pythonlibs/ <br>
- 
-Numpy+mkl http://www.lfd.uci.edu/~gohlke/pythonlibs/ <br>
- 
-protobuf (for p3) pip3 install protobuf==3.0.0b2 <br>
-
-##For ArcGis pro 1.3
- * http://pro.arcgis.com/en/pro-app/arcpy/get-started/installing-python-for-arcgis-pro.htm
- 
- 
 
