@@ -3,16 +3,24 @@
 Toolbox names are  ArcSDM and ArcSDMPythonToolbox
 
 
-#Python Toolbox
+## Python Toolbox
 
-## Weights of evidence
- * Training sites reduction (feature complete)
-   * Make output layer from the thinning!
+### Weights of evidence
+ * Fuzzy logic / Fuzzy membership
+  * Categorical & Reclass
+  * Categorical membership
+  * TOC Fuzzification
+
+ * Training sites reduction 
+  
  * Calculate weights (Doesn't work correctly or incorrect input data?)
  * Logistic regression (WIP Janne)
  * Area frequency tool (WIP Tero)
  * Calculate Response (feature complete)
  
+## Experimental tools toolbox
+ * 
+
 
 ## What else?
  * Add here
