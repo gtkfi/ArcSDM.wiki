@@ -4,6 +4,9 @@
 Either download the zip or to stay up to date with updates, get github desktop client from here:
 https://desktop.github.com/
 
+## Download demodata
+
+
 ## Init new workdirectory
 
 Do not work against data directory, instead make new work copy by clicking initworkdir.bat script:
