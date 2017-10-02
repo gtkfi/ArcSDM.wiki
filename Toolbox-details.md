@@ -1,5 +1,7 @@
 # Toolbox details
 
+The toolbox is currently feature and code complete but uncleaned.
+
 Toolbox names are  ArcSDM.pyt and Experimental_tools.pyt
 
 
