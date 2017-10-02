@@ -17,5 +17,6 @@ areafrequency.py
     Don L Sawatzky, Spokane, WA, USA: Python software development
 
 Calculateresponse
+
     NewCalcResp3.py
     Modifications for use of Lookup_sa by Ryan Bryn, ESRI
