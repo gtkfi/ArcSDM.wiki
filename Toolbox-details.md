@@ -1,9 +1,9 @@
-#Toolbox details
+# Toolbox details
 
-Toolbox names are  ArcSDM and ArcSDMPythonToolbox
+Toolbox names are  ArcSDM.pyt and Experimental_tools.pyt
 
 
-## Python Toolbox
+## Python Toolbox - ArcSDM.pyt
 
 ### Fuzzy logic / Fuzzy membership
  * Categorical & Reclass
@@ -25,55 +25,26 @@ Toolbox names are  ArcSDM and ArcSDMPythonToolbox
 
 ### Weights of evidence
  * Agterberg-Cheng CI Test
-
-
+ * Area frequency table
+ * Calculate Response
+ * Calculate weights
+ * Logistic regression
  * Training sites reduction 
   
- * Calculate weights (Doesn't work correctly or incorrect input data?)
- * Logistic regression (WIP Janne)
- * Area frequency tool (WIP Tero)
- * Calculate Response (feature complete)
  
-## Experimental tools toolbox
- * 
+
+## Experimental tools toolbox (experimental_tools.pyt)
+### SOM
+ * SOM - linear distance from BMU
+
+### Utilities
+ * Rescale raster values to new float raster
 
 
-## What else?
- * Add here
+
  
-# Binary toolbox
-## Fuzzy logic
-
-## Utilities
+## Utilities missing (and not planned)
  * AddBearings tool (addbearings.py)
  * Calculate bends (calculate_bends.py)
- * 
-
-## Weights of evidence
-
-* Calculate weights (works)
- * Calculate_Weights.py [renamed from original]
- * SDMValues.py (rename this)
- * WorkArounds_93.py (rename this)
-
-* Calculate response (processing)
-
-* Grand wofe (Not working)
-
-* Training sites reduction (works with shapes and geodatabase) 
- * SiteReduction.py
-  * SDMValues.py removed 
- * Work needed 
  
 
-* Logistic regression
- * LogisticRegressionAll.py
- * floatingrasterarray.py
- * Problems
-  * Uses own tmpdir
-  * Needs work 
-
-
-
-## SCripts
- * SDMValues - why is this needed? Closer study required.
