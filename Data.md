@@ -1,35 +1,44 @@
-# Data provided with ArcSDM
+# Demodata for ArcSDM
 
-All the datafiles are contained within /data directory.
+All the demodata is now contained in single filegeodatabase available for download separately. 
 
 Learn more about the directory structure at [[directory structure|structure]] page.
 
-## Shapefiles
-Shapefiles for the project are contained under /shp directory
+Note! The official metadata is provided with the demo data package - this page is for quick reference only
 
-* **domli.shp** - *Polyline* - Lithology domain borders 
-* **gold_deposits** - *Points* - Known gold deposits (can be used as training points)
-* **litho_lines.shp** - *Polyline* - Lithology borders
-* **lithpo97_b_lapland.shp** - *Polygon* - Bedrock map of Lapland in 1:1M scale
-* **ni_deposits** - *Points* - Known nickel deposits (can be used as training points)
-* **struli97.shp** - *Polygon* - Tectonic structures from bedrock map in 1:1M scale
-* **study_area.shp** - *Polygon* - Study area mask polygon (can and should be used as mask)
+## Vectordata
+* **Bedrock200k**
+* **Bedrock200k_line**
+* **Blackshale200k**
+* **Domli**
+* **Geochem_1**
+* **Geochem_2**
+* **Gravity_worms**
+* **IOCG**
+* **Magmatic_NiCu**
+* **Magmatic_PGE**
+* **Mineral_deposits**
+* **Orogenic_gold**
+* **struct200k**
+* **Study_area**
+
+## Rasterdata
+* **dns_stru200k**  - Density of structural lines 1:200k
+* **dns_worms** - Density of worms
+* **dst_domli**  - Calculated distance to lithology domain borders
+* **dst_worms** - Distance to worm lines
+* **dstblackshale** - Distance to blackshale deposits
+* **em_app_res** - Electromagnetic / Apparent resistivity 
+* **em_quadrature** - Electromagnetic data quadrature data
 
 
-## Grids
 
-All grids in 1000m x 1000m scale
- 
 * **am** -  Aerogeophysical map, magnetic component
 * **app_res** - Apparent resistivity 
 * **bedrock1m** - Bedrock map in raster format
-* **dns_struli** - Density of structural lines
-* **dst_domli** - Calculated distance to lithology domain borders
-* **dst_struli** - Calculated distance to structural lines
 * **in-phase** - Electromagnetic data?
 * **info** 
 * **litho_lin_dns** - Density of lithological lines
-* **quadrature** - Electromagnetic data?
 * **study_area_g** - Study area mask as grid
 * **till_gc_as** - Till geochemistry (As)
 * **till_gc_au** - Till geochemistry (Au)
@@ -41,13 +50,8 @@ All grids in 1000m x 1000m scale
 * **till_gc_te** - Till geochemistry (Te)
 * 
 
-## Filegeodatabase
 
-Filegeodatabase contains all above mentioned datasets in highly compact and useful filegeodatabase format. 
 
-## Projects and lyr files
 
-**lithpo97_b_lapland.lyr** 
-
-**struli97.lyr** 
+ 
 
