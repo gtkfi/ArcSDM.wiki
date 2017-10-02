@@ -5,11 +5,27 @@ Toolbox names are  ArcSDM and ArcSDMPythonToolbox
 
 ## Python Toolbox
 
+### Fuzzy logic / Fuzzy membership
+ * Categorical & Reclass
+ * Categorical membership
+ * TOC Fuzzification
+
+### Neural network
+ * Combine NNOutput files
+ * Neural network input files
+ * Neural network output files
+ * Partition NNInput files
+
+### ROC Tool
+ * Calculate ROC Curves and AUC Values
+
+### Utilities
+ * Get SDM Parameters
+ * Symbolize raster with priorprobablity
+
 ### Weights of evidence
- * Fuzzy logic / Fuzzy membership
-  * Categorical & Reclass
-  * Categorical membership
-  * TOC Fuzzification
+ * Agterberg-Cheng CI Test
+
 
  * Training sites reduction 
   
