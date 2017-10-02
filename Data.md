@@ -30,11 +30,19 @@ Note! The official metadata is provided with the demo data package - this page i
 * **dstblackshale** - Distance to blackshale deposits
 * **em_app_res** - Electromagnetic / Apparent resistivity 
 * **em_quadrature** - Electromagnetic data quadrature data
+* **em_real** - Electromagnetic real variable
+* **era_200k** 
+* **group_200k**
+* **litho200klind**
+* **magnetic**
+* **NN1**
+* **rc_app_res** 
+* **rc_dnsstru** - Reclassified domain structural lines
+* **rm_em_real**
+* **rc_magn** - Reclassified magnetic
 
 
 
-* **am** -  Aerogeophysical map, magnetic component
-* **app_res** - Apparent resistivity 
 * **bedrock1m** - Bedrock map in raster format
 * **in-phase** - Electromagnetic data?
 * **info** 
