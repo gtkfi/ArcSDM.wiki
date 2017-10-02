@@ -5,7 +5,7 @@ Either download the zip or to stay up to date with updates, get github desktop c
 https://desktop.github.com/
 
 ## Download demodata
-
+Demodata is offered as a zip package here: https://www.dropbox.com/s/aq1ltwj2xldwkgs/ArcSDM%20Demodata.zip?dl=0 
 
 ## Init new workdirectory
 
