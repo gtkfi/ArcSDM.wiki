@@ -15,7 +15,7 @@ The status of the project is code and feature complete. The toolbox is tested an
 
 Ideas are to be written on [[Ideas page|Ideas]]. 
 
-Description about needed environment variables can be found on [[Environment variables|EnvironmentVariables]] page. 
+Description about needed environment variables can be found on [[Environment variables|Environment Variables]] page. 
 
 
 Information and status of the tools in the toolbox is found [[here|Toolbox details]].
