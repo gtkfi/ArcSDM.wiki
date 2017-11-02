@@ -20,6 +20,10 @@ http://aka.ms/vcpython27
 **python -m pip install -I scikit-learn**
 1. Restart ArcMap
 
+##### ArcGis pro and experimental tools toolbox
+Add scikit-learn library from integrated library manager
+[[images/conda_scikit-learn.png|alt=conda_scikit-learn.png]]
+
 
 
 
