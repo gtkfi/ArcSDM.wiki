@@ -25,7 +25,8 @@ Add scikit-learn library from integrated library manager
 [[images/conda_scikit-learn.png|alt=conda_scikit-learn.png]]
 
 
-
+### Environmental values
+Details here [[Environment-values|Environment-values]]
 
 
 
