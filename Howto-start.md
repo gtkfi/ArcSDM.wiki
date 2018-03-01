@@ -20,9 +20,16 @@ http://aka.ms/vcpython27
 **python -m pip install -I scikit-learn**
 1. Restart ArcMap
 
-##### ArcGis pro and experimental tools toolbox
 
-Note: These tips are for ArcGis pro 2.0 only! Later version might differ.
+##### ArcGis pro 2.1.0 and experimental tools toolbox
+
+New arcGis pro version includes Scipy and all you need to do is install scikit-learn from the package list.
+
+* Go to Project - Python and press Add Packages. Select scikit-learn package and press install.
+
+##### ArcGis pro 2.0 and experimental tools toolbox
+
+Note: These tips are for ArcGis pro 2.0 only!  
 
 First- 
 * Open the command line as an administrator
