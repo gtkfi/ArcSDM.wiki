@@ -22,13 +22,15 @@ http://aka.ms/vcpython27
 
 ##### ArcGis pro and experimental tools toolbox
 
+Note: These tips are for ArcGis pro 2.0 only! Later version might differ.
+
 First- 
 * Open the command line as an administrator
 * Change directories to C:\Program Files\ArcGIS\Pro\bin\Python\envs\arcgispro-py3\Scripts
 * Use pip commands to uninstall current version of scikit-learn (pip uninstall scikit-learn) 
 * Once uninstalled reinstall again using pip command (pip install -U scikit-learn)
 * This should install again at the current version 
- * A good way to double check would be to navigate to C:\Program Files\ArcGIS\Pro\bin\Python\envs\arcgispro-py3\Lib\site-packages and see if the old package was removed and the correct version installed
+ * A good way to double check would be to navigate to C:\Program Files\ArcGIS\Pro\bin\Python\envs\arcgispro-py3\Lib\site-packages and see if the old package was removed and the correct version installed. Type "Dir"
 
 Second, we will need to create a new environment variable for ArcGIS Pro: 
 * Close out of ArcGIS Pro
@@ -39,7 +41,7 @@ Second, we will need to create a new environment variable for ArcGIS Pro:
 * Once activated, install the arcgis package by typing in conda install -c esri arcgis
 * Once this is done installing, close out of the command prompt and open ArcGIS Pro again
 * Navigate to Project > Python > change project environment drop-down to my_new_pro_env
-* Select Add Package > find scikit-learn and it should be at version .19.0
+* Select Add Package > find scikit-learn and it should be at version .19.0 or higher
 * Add package 
 
 [[images/conda_scikit-learn.png|alt=conda_scikit-learn.png]]
