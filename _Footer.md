@@ -1,1 +1,1 @@
-ArcSDM is part of MPM project 2016-2017 c/o Geological survey of Finland 
+ArcSDM is part of MPM project 2016-2018 c/o Geological survey of Finland 
