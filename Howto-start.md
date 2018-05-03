@@ -16,10 +16,8 @@ alt="How to download and extract the toolbox" width="240" height="180" border="1
 Experimental toolbox requires additional scipy tools. To install for ArcGis 10.4.1:
 1. Download and install python MS VC9 redistributable 
 http://aka.ms/vcpython27
-1. For python 2.7.10 (AG 10.4.1), in commandprompt type
-1.1.
-change your directory to your Arcgis python directory. Typically for desktop something like this c:\python27\arcgis10.x\
-1.1.
+1. Start Windows command prompt and change your directory to your Arcgis desktop python installation (containing python.exe). Typically something like c:\python27xx\arcgis10.x\
+1. For python 2.7.1x (AG 10.4-10.5(10.6?)), in commandprompt type
 **python -m pip install -I scikit-learn**
 1. Restart ArcMap
 
