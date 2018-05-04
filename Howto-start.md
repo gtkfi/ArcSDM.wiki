@@ -21,6 +21,9 @@ http://aka.ms/vcpython27
 **python -m pip install -I scikit-learn**
 1. Restart ArcMap
 
+##### Solving installation problems on additional libraries
+Refer to this [[installation_problems|guide for Installation problems]]
+
 
 ##### ArcGis pro 2.1.0 and experimental tools toolbox
 
