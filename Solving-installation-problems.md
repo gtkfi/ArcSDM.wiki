@@ -5,7 +5,7 @@ Check syntax on experimental toolbox still shows something like this after you h
 > ImportError: cannot import name __check_build__
 
 **Fix** Additionally you might need to install scipy:
-`python -m pip install -I scikit-learn`
+`python -m pip install -I scipy`
 
 # ArcGis pro 
 ## Experimental tools require Scikit-learn and it won't install
