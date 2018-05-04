@@ -1,3 +1,12 @@
+#Arcgis desktop
+
+## Won't work even after installing scikit-learn
+Check syntax on experimental toolbox still shows something like this after you have installed scikit-learn:
+> ImportError: cannot import name __check_build__
+
+**Fix** Additionally you might need to install scipy:
+`python -m pip install -I scikit-learn`
+
 # ArcGis pro 
 ## Experimental tools require Scikit-learn and it won't install
 
@@ -33,6 +42,4 @@ And finally confirm change
 
 Now when opening ArcGis python command prompt from the shortcut, it should look like this:
 Your administrative python command prompt window should look like this:
-[[images/running_python_cmd_as_admin
-.png|alt=running_python_cmd_as_admin
-]]
+[[images/running_python_cmd_as_admin.png|alt=running_python_cmd_as_admin]]
