@@ -22,7 +22,7 @@ http://aka.ms/vcpython27
 1. Restart ArcMap
 
 ##### Solving installation problems on additional libraries
-Refer to this [[guide for solving installation problems|solving_installation_problems]]
+Refer to this [[guide for solving installation problems|Solving installation problems]]
 
 
 ##### ArcGis pro 2.1.0 and experimental tools toolbox
