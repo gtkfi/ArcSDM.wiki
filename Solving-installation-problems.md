@@ -1,5 +1,7 @@
 # Arcgis desktop
 
+## Related Issues
+[#93](https://github.com/gtkfi/ArcSDM/issues/93)
 ## Won't work even after installing scikit-learn
 Check syntax on experimental toolbox still shows something like this after you have installed scikit-learn:
 > ImportError: cannot import name __check_build__
