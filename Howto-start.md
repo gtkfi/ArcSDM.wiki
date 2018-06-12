@@ -13,6 +13,10 @@ Click "Clone or download" and select suitable download option for you. "Download
 alt="How to download and extract the toolbox" width="240" height="180" border="10" /></a>
 
 #### Experimental toolbox
+
+Experimental toolbox can't be used on ArcGis desktop 10.6 due to numpy version requirement mismatch of ArcGis and sklearn package used inside toolbox.
+
+
 Experimental toolbox requires additional scipy tools. To install for ArcGis 10.4.1:
 1. Download and install python MS VC9 redistributable 
 http://aka.ms/vcpython27
