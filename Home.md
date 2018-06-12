@@ -4,6 +4,8 @@ This is home wiki for ArcSDM 5 - the new Spatial data modeller toolbox for ArcGi
 
 ## Howto start
 
+Note: Experimental tools can't be used in ArcGis desktop 10.6 due to mismatch in python Numpy package requirement!
+
 [[Refer to howto documentation|Howto start]].
 
 
