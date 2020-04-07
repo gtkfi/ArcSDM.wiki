@@ -1,13 +1,8 @@
 # Arcgis desktop
 
-## Related Issues
-[#93](https://github.com/gtkfi/ArcSDM/issues/93)
-## Won't work even after installing scikit-learn
-Check syntax on experimental toolbox still shows something like this after you have installed scikit-learn:
-> ImportError: cannot import name __check_build__
+## Experimental toolbox
+Experimental toolbox DOES NOT work with Arcgis desktop!
 
-**Fix** Additionally you might need to install scipy:
-`python -m pip install -I scipy`
 
 # ArcGis pro 
 ## Experimental tools require Scikit-learn and it won't install
