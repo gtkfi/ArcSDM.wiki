@@ -14,15 +14,7 @@ alt="How to download and extract the toolbox" width="240" height="180" border="1
 
 #### Experimental toolbox
 
-Experimental toolbox can't be made work in ArcGis desktop due to numpy version requirement mismatch of ArcGis and sklearn package used inside toolbox. After installing scikit-learn you will get ImportError: "cannot import name __check_build" error.
-
-
-
-Experimental toolbox requires additional scipy tools. To install for ArcGis 10.7.1:
-1. Start Windows command prompt and change your directory to your Arcgis desktop python installation (containing python.exe). Typically something like c:\python27xx\arcgis10.x\
-1. For python 2.7.1x (AG 10.4-10.5(10.6?)), in commandprompt type
-**python -m pip install -I scikit-learn**
-1. Restart ArcMap
+Currently Experimental toolbox won't work in ArcGis desktop. This is due to numpy version requirement mismatch of ArcGis and sklearn package used inside toolbox. After installing scikit-learn you will get ImportError: "cannot import name __check_build" error.
 
 ##### Solving installation problems on additional libraries
 Refer to this [[guide for solving installation problems|Solving installation problems]]
@@ -41,19 +33,15 @@ However you can't always modify your default environment and you need to clone i
 First- 
 * Close out of ArcGIS Pro
 * Navigate to the Start Menu > All Programs >  ArcGIS > ArcGIS Pro > Python Command Prompt 
-* Note that your prompt should look something like '(arcgispro-py3) C:\Users\tronkko\AppData\Local\ESRI\conda\envs\arcgispro-py3>'
-* Once the command prompt opens up, type in conda create --name my_new_pro_env python=3.6
-
-
-
-* Once the new variable is created, activate it by typing in activate my_new_pro_env
-* Once activated, install the arcgis package by typing in conda install -c esri arcgis
+* Note that your prompt should look something like '(arcgispro-py3) C:\Users\user1\AppData\Local\ESRI\conda\envs\arcgispro-py3>'
+* Once the command prompt opens up, type in conda 'create --clone arcgispro-py3 --name my_new_pro_env'  (make sure to replace arcgispro-py3 with your old environment name)
+* Once the new environment is created, activate it by typing in activate my_new_pro_env
+* Once activated, install the arcgis package by typing in conda install scikit-learn
 * Once this is done installing, close out of the command prompt and open ArcGIS Pro again
 * Navigate to Project > Python > change project environment drop-down to my_new_pro_env
-* Select Add Package > find scikit-learn and it should be at version .19.0 or higher
-* Add package 
 
-[[images/conda_scikit-learn.png|alt=conda_scikit-learn.png]]
+Open up ArcSDM experimental toolbox to verify it works.
+
 
 
 ### Environmental values
@@ -63,7 +51,7 @@ Details here [[Environment-values|Environment-values]]
 
 
 ### Demodata <br>
-Download the demodata as a zip package from here: https://www.dropbox.com/s/aq1ltwj2xldwkgs/ArcSDM%20Demodata.zip?dl=0  <br>
+Download the demodata as a zip package from here: https://github.com/gtkfi/demodata/releases/download/v1.0/ArcSDM_Demodata.zip  <br>
 Open and save the zip optionally to your ArcSDM toolbox installation folder as "Data" folder. Then click "initworkdir.bat" to create (or overwrite older) working copy. <br>
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=4rU1oDqEUrQ
