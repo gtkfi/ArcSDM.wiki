@@ -14,12 +14,11 @@ alt="How to download and extract the toolbox" width="240" height="180" border="1
 
 #### Experimental toolbox
 
-Experimental toolbox can't be used on ArcGis desktop 10.6 due to numpy version requirement mismatch of ArcGis and sklearn package used inside toolbox.
+Experimental toolbox can't be made work in ArcGis desktop due to numpy version requirement mismatch of ArcGis and sklearn package used inside toolbox. After installing scikit-learn you will get ImportError: "cannot import name __check_build" error.
 
 
-Experimental toolbox requires additional scipy tools. To install for ArcGis 10.4.1:
-1. Download and install python MS VC9 redistributable 
-http://aka.ms/vcpython27
+
+Experimental toolbox requires additional scipy tools. To install for ArcGis 10.7.1:
 1. Start Windows command prompt and change your directory to your Arcgis desktop python installation (containing python.exe). Typically something like c:\python27xx\arcgis10.x\
 1. For python 2.7.1x (AG 10.4-10.5(10.6?)), in commandprompt type
 **python -m pip install -I scikit-learn**
@@ -29,29 +28,24 @@ http://aka.ms/vcpython27
 Refer to this [[guide for solving installation problems|Solving installation problems]]
 
 
-##### ArcGis pro 2.1.0 and experimental tools toolbox
+##### ArcGis pro 2.5+ and experimental tools toolbox
 
 New arcGis pro version includes Scipy and all you need to do is install scikit-learn from the package list.
-
+However you can't always modify your default environment and you need to clone it from manage envronments button.
+* Clone your environment and activate it from the python menu
+* Restart Arcgis pro
 * Go to Project - Python and press Add Packages. Select scikit-learn package and press install.
 
-##### ArcGis pro 2.0 and experimental tools toolbox
-
-Note: These tips are for ArcGis pro 2.0 only!  
+##### ArcGis pro 2.5 alternative installation method by python command line
 
 First- 
-* Open the command line as an administrator
-* Change directories to C:\Program Files\ArcGIS\Pro\bin\Python\envs\arcgispro-py3\Scripts
-* Use pip commands to uninstall current version of scikit-learn (pip uninstall scikit-learn) 
-* Once uninstalled reinstall again using pip command (pip install -U scikit-learn)
-* This should install again at the current version 
- * A good way to double check would be to navigate to C:\Program Files\ArcGIS\Pro\bin\Python\envs\arcgispro-py3\Lib\site-packages and see if the old package was removed and the correct version installed. Type "Dir"
-
-Second, we will need to create a new environment variable for ArcGIS Pro: 
 * Close out of ArcGIS Pro
-* Navigate to the Start Menu > All Programs >  ArcGIS > ArcGIS Pro > right-click and run Python Command Prompt as Administrator 
- * If using Windows 10, simply type in Python Command Prompt > right click> Open File Location> right-click and run Python Command Prompt as Administrator
+* Navigate to the Start Menu > All Programs >  ArcGIS > ArcGIS Pro > Python Command Prompt 
+* Note that your prompt should look something like '(arcgispro-py3) C:\Users\tronkko\AppData\Local\ESRI\conda\envs\arcgispro-py3>'
 * Once the command prompt opens up, type in conda create --name my_new_pro_env python=3.6
+
+
+
 * Once the new variable is created, activate it by typing in activate my_new_pro_env
 * Once activated, install the arcgis package by typing in conda install -c esri arcgis
 * Once this is done installing, close out of the command prompt and open ArcGIS Pro again
